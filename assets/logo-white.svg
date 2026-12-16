@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="UKRC — UK Recruitment Consultants">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200" role="img" aria-label="UKRC — UK Recruitment Consultants">
   <style>@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&amp;display=swap');
     .t{font-family:'Outfit','Poppins','Segoe UI',Arial,sans-serif}</style>
   <defs>
@@ -27,5 +27,5 @@
   <circle cx="42.8" cy="67" r="11.5" fill="url(#g2)"/>
   <circle cx="100" cy="100" r="9" fill="#FFFFFF"/>
   <text class="t" x="222" y="112" font-size="92" font-weight="800" letter-spacing="2" fill="#FFFFFF">UKRC</text>
-  <text class="t" x="225" y="152" font-size="25" font-weight="600" letter-spacing="3.2" fill="#9FE3DF">UK RECRUITMENT CONSULTANTS</text>
+  <text class="t" x="225" y="146" font-size="16" font-weight="600" textLength="254" lengthAdjust="spacing" fill="#9FE3DF">UK RECRUITMENT CONSULTANTS</text>
 </svg>
