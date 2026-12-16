@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="UKRC — UK Recruitment Consultants">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7EE0DA"/>
+      <stop offset="1" stop-color="#3CC2BB"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ED3CC"/>
+      <stop offset="1" stop-color="#2AA9A3"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-width="12" stroke-linecap="round">
+    <path d="M71.9 44.8 Q100 74 128.1 44.8" stroke="url(#g1)"/>
+    <path d="M133.8 48 Q122.5 87 161.9 96.8" stroke="url(#g2)"/>
+    <path d="M161.9 103.2 Q122.5 113 133.8 152" stroke="url(#g1)"/>
+    <path d="M128.1 155.2 Q100 126 71.9 155.2" stroke="url(#g2)"/>
+    <path d="M66.2 152 Q77.5 113 38.1 103.2" stroke="url(#g1)"/>
+    <path d="M38.1 96.8 Q77.5 87 66.2 48" stroke="url(#g2)"/>
+  </g>
+  <circle cx="100" cy="34" r="11.5" fill="url(#g1)"/>
+  <circle cx="157.2" cy="67" r="11.5" fill="url(#g2)"/>
+  <circle cx="157.2" cy="133" r="11.5" fill="url(#g1)"/>
+  <circle cx="100" cy="166" r="11.5" fill="url(#g2)"/>
+  <circle cx="42.8" cy="133" r="11.5" fill="url(#g1)"/>
+  <circle cx="42.8" cy="67" r="11.5" fill="url(#g2)"/>
+  <circle cx="100" cy="100" r="9" fill="#FFFFFF"/>
+</svg>
