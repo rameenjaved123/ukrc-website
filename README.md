@@ -7,9 +7,9 @@ A fast, responsive, single-page static site. It needs no build step: plain HTML,
 ## Structure
 
 ```
-index.html          Page markup (hero, services, about, approach, contact)
+index.html          Page markup (hero, services, international students, about, approach, contact)
 css/styles.css      All styling (brand tokens at the top)
-js/main.js          Mobile menu, scroll reveal, contact form → WhatsApp
+js/main.js          Menu, preloader, scroll reveals, parallax, progress bar, 3D tilt, magnetic buttons, form → WhatsApp
 assets/
   logo.svg          Full logo (mark + wordmark), for light backgrounds
   logo-white.svg    Full logo for dark backgrounds
